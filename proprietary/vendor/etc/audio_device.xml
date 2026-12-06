@@ -85,8 +85,8 @@
         <path name="builtin_Mic_Mic1" value="turnon">
             <kctl name="ADC L Mux" value="Left Preamplifier" />
             <kctl name="ADC R Mux" value="Right Preamplifier" />
-            <kctl name="PGA L Mux" value="AIN2" />
-            <kctl name="PGA R Mux" value="AIN2" />
+            <kctl name="PGA L Mux" value="AIN0" />
+            <kctl name="PGA R Mux" value="AIN0" />
         </path>
         <path name="builtin_Mic_Mic1" value="turnoff">
             <kctl name="ADC L Mux" value="Idle" />
@@ -133,8 +133,8 @@
         <path name="builtin_Mic_SingleMic" value="turnon">
             <kctl name="ADC L Mux" value="Left Preamplifier" />
             <kctl name="ADC R Mux" value="Right Preamplifier" />
-            <kctl name="PGA L Mux" value="AIN2" />
-            <kctl name="PGA R Mux" value="AIN2" />
+            <kctl name="PGA L Mux" value="AIN0" />
+            <kctl name="PGA R Mux" value="AIN0" />
         </path>
         <path name="builtin_Mic_SingleMic" value="turnoff">
             <kctl name="ADC L Mux" value="Idle" />
